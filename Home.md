@@ -2,10 +2,10 @@ Welcome to the wiki home of AGIL++!
 Thank you for showing interest in this project 😀 
 This page details the usage of the extension.
 
-### Prerequisites:
+### Prerequisites
 - This repository is installed as a Chrome extension
 
-### Create and Fetch Templates:
+### Create and Fetch Templates
 ℹ A template is just data that can be saved and reused later.
 ⚠ Currently only Project tab's data can be saved as a Template. Presence Time Support will be added soon.
 
@@ -19,10 +19,10 @@ This page details the usage of the extension.
 5. This template should now be available in the _Select Template_ options
 6. ℹ Using the same name as before will overwrite the previous template
 
-#### Use a template:
+#### Use a template
 1. Select a saved template from the _Select Template_ dropdown
 2. Wait a few seconds for the data to be populated.
 
-### Common Troubleshooting:
+### Common Troubleshooting
 - Refreshing the page should solve most of the current issues
 - Currently a template cannot be deleted, just overwritten.
