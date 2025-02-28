@@ -1,4 +1,3 @@
-## AGIL++ Wiki
 Welcome to the wiki home of AGIL++! 
 Thank you for showing interest in this project 😀 
 This page details the usage of the extension.
