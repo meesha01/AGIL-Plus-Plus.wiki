@@ -1,4 +1,4 @@
-Welcome to the wiki home of AGIL++! 
+Welcome to the wiki home of AGILTime++! 
 Thank you for showing interest in this project 😀 
 This page details the usage of the extension.
 
