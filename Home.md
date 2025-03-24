@@ -35,4 +35,3 @@ This page details the usage of the extension.
 
 ### Common Troubleshooting
 - Refreshing the page should solve most of the current issues
-- Currently a template cannot be deleted, just overwritten.
