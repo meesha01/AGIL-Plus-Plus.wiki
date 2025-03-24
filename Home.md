@@ -23,6 +23,16 @@ This page details the usage of the extension.
 1. Select a saved template from the _Select Template_ dropdown
 2. Wait a few seconds for the data to be populated.
 
+#### Update a template:
+1. Use / fetch the template you want to update
+2. Change the fields
+3. Save the template with the same name, this will overwrite the previous values
+
+#### Delete a template:
+1. Deleting a template is not directly supported yet. See [Issue #3](https://github.com/meesha01/AGIL-Plus-Plus/issues/3)
+2. If you really want to delete a template, follow Chrome's guide to [View and Edit LocalStorage](https://developer.chrome.com/docs/devtools/storage/localstorage/)
+3. Delete the key agilplusplus_data__<template_name>
+
 ### Common Troubleshooting
 - Refreshing the page should solve most of the current issues
 - Currently a template cannot be deleted, just overwritten.
