@@ -7,7 +7,6 @@ This page details the usage of the extension.
 
 ### Create and Fetch Templates
 ℹ A template is just data that can be saved and reused later.
-⚠ Currently only Project tab's data can be saved as a Template. Presence Time Support will be added soon.
 
 #### Save a new Template
 1. Navigate to the Project Tab of _Time and performance recording_
@@ -16,8 +15,9 @@ This page details the usage of the extension.
     <img src="https://github.com/user-attachments/assets/50a57b66-3fbb-4c2d-8340-d80a6686c154" width="400">
 3. To Save Project data as Template, simply enter the data as you normally would.
 4. Then give it a name, and click _Save Template_ 
+ > [!TIP] 
+ > Using the same name as before will overwrite the previous template
 5. This template should now be available in the _Select Template_ options
-6. ℹ Using the same name as before will overwrite the previous template
 
 #### Use a template
 1. Select a saved template from the _Select Template_ dropdown
@@ -32,6 +32,13 @@ This page details the usage of the extension.
 1. Deleting a template is not directly supported yet. See [Issue #3](https://github.com/meesha01/AGIL-Plus-Plus/issues/3)
 2. If you really want to delete a template, follow Chrome's guide to [View and Edit LocalStorage](https://developer.chrome.com/docs/devtools/storage/localstorage/)
 3. Delete the key agilplusplus_data__<template_name>
+
+### Save Presence time:
+> [!WARNING]  
+> Experimental feature.
+
+- You can now save the same presence time for all weekdays in a single click.
+- Simply, enter the times as you normally would, and click the "Save All" button.
 
 ### Common Troubleshooting
 - Refreshing the page should solve most of the current issues
