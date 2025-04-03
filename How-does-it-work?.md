@@ -6,13 +6,13 @@ This page provides an overview of how this extension works.
 ### In what environment does it run?
 - This app is written to run as a Chrome extension.
 - However, unlike regular extensions, it isn't available in the Chrome webstore. 
-- Instead, it has to be installed as an "unpacked" extension by downloading the code. See the [README](https://github.com/meesha01/AGIL-Plus-Plus/blob/main/README.md) for more information.
+- Instead, it has to be installed as an "unpacked" extension by downloading the code. See the [README](https://github.com/meesha01/AGIL-Plus-Plus/blob/main/README.md#installation) for more information.
 
 ### Method 1 - UI Manipulation
-This method essentially mimics the user. That is, it changes the form fields like a user would.
+This method essentially mimics the user. That is, it changes the form fields and presses buttons like a user would.
 
 1. The extension has [content scripts](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts) that run alongside the AGILTime website.
-2. The scripts scan the AGILTime website and wait for certain UI elements to be loaded. 
+2. The scripts scan the website and wait for certain UI elements to be loaded. 
 3. When they are loaded, this triggers new UI elements (buttons, text-input, dropdown) to be added to the page.
 4. When the user interacts with the new elements, depending on the interaction, the existing input fields are changed. 
 
